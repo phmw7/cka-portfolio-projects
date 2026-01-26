@@ -1,0 +1,9 @@
+.DS_Store
+.Trash
+.vscode/
+.idea/
+*.swp
+*.log
+Pictures/
+Downloads/
+Library/
