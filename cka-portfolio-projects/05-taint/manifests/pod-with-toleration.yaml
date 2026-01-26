@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: taint-test-pod
+spec:
+  containers:
+  - name: nginx-container
+    image: nginx:1.22
+  tolerations:
+  - key: "dedicated"
+    operator: "Equal"
+    value: "project-05"
+    effect: "NoSchedule"
