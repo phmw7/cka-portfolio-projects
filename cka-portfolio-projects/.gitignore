@@ -1,0 +1,62 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+*.bak
+.vscode/
+.idea/
+*.code-workspace
+
+# Shell / history
+.bash_history
+.zsh_history
+.zsh_sessions/
+.bash_sessions/
+
+# Kubernetes local state
+.kube/
+.minikube/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# SSH / keys (CRITICAL)
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.ssh/
+
+# Mac system
+.Trashes
+.Spotlight-V100
+
+# Never track home folders
+Desktop/
+Documents/
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+VirtualBox VMs/
+
+# Misc
+*.log
