@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Swap / temp files
+*.swp
+*.tmp
+
+# Kubernetes local state
+.kube/
+.minikube/
+
+# IDEs
+.vscode/
+.idea/
